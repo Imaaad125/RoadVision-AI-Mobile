@@ -1,6 +1,6 @@
 {
   "name": "roadvision-ai-mobile",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "private": true,
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
@@ -11,13 +11,18 @@
   },
   "dependencies": {
     "@expo-google-fonts/inter": "^0.4.2",
-    "@react-native-community/slider": "5.1.2",
-    "expo": "~55.0.32",
-    "expo-font": "~55.0.8",
-    "expo-image-picker": "~55.0.24",
-    "expo-splash-screen": "~55.0.25",
-    "react": "19.2.0",
-    "react-native": "0.83.10",
-    "react-native-safe-area-context": "~5.6.0"
+    "@react-native-community/slider": "5.2.1",
+    "expo": "~58.1.1",
+    "expo-font": "~58.0.12",
+    "expo-image-picker": "~58.0.10",
+    "expo-splash-screen": "~58.0.15",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1"
+  },
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "11.0.10"
+    }
   }
 }

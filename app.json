@@ -2,7 +2,7 @@
   "expo": {
     "name": "RoadVision AI",
     "slug": "roadvision-ai-mobile",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "icon": "./assets/app-icon.png",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
@@ -12,7 +12,7 @@
     },
     "android": {
       "package": "com.roadvisionai.mobile",
-      "versionCode": 3,
+      "versionCode": 4,
       "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW", "android.permission.READ_EXTERNAL_STORAGE", "android.permission.WRITE_EXTERNAL_STORAGE"]
     },
     "plugins": [

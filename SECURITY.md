@@ -1,7 +1,3 @@
 # Security review — December 2, 2026
 
-Removed unnecessary overlay and broad Android storage permissions and the optional ngrok development dependency. APK v1 signature was verified using apksigner. Keep the existing signing key.
-
-npm audit reports six remaining findings (three moderate, three high), associated with Expo build tooling: glob 13.0.7, minimatch 10.2.6 and zod 3.25.76 plus dependent packages. npm proposes an incompatible Expo SDK 52 downgrade; do not use audit fix --force. Patched major versions require compatibility validation before adoption. These findings remain open; passing Expo Doctor does not establish security. Use trusted build inputs and review upstream fixes before public release.
-
-Standalone APK installation and Play Protect acceptance remain unverified. Report vulnerabilities to the developer contact in PRIVACY.md.
+Migrated to Expo 58.1.1 and compatible React Native 0.88.1. Removed unnecessary overlay and broad storage permissions and optional ngrok development dependency. Applied scoped @expo/fingerprint minimatch override to 11.0.10. npm install reported zero vulnerabilities across 483 packages. Application tests 6/6, Expo Doctor 20/20, Android and iOS JavaScript exports passed. Reassess override when upstream updates its dependency. A clean audit does not establish complete security. Native builds, physical device testing, Play Protect acceptance and Azure log retention verification remain pending. Preserve existing signing credentials. Report security issues using the contact in PRIVACY.md.
