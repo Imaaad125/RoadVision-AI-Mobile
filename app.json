@@ -2,7 +2,8 @@
   "expo": {
     "name": "RoadVision AI",
     "slug": "roadvision-ai-mobile",
-    "version": "1.0.0",
+    "version": "1.0.1",
+    "icon": "./assets/app-icon.png",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "ios": {
@@ -11,7 +12,7 @@
     },
     "android": {
       "package": "com.roadvisionai.mobile",
-      "versionCode": 2,
+      "versionCode": 3,
       "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW", "android.permission.READ_EXTERNAL_STORAGE", "android.permission.WRITE_EXTERNAL_STORAGE"]
     },
     "plugins": [
@@ -23,7 +24,8 @@
           "microphonePermission": false
         }
       ],
-      "expo-font"
+      "expo-font",
+      ["expo-splash-screen", {"image": "./assets/app-icon.png", "imageWidth": 180, "resizeMode": "contain", "backgroundColor": "#141917"}]
     ],
     "owner": "imad_bekkouche",
     "extra": {
