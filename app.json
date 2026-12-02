@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "RoadVision AI",
+    "slug": "roadvision-ai-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.roadvisionai.mobile",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.roadvisionai.mobile"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Select a road photograph for analysis.",
+          "cameraPermission": "Capture a road photograph for analysis.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-font"
+    ],
+    "owner": "imad_bekkouche",
+    "extra": {
+      "eas": {
+        "projectId": "0e91bfba-1e38-447f-9bf3-13d9dbcd41f1"
+      }
+    }
+  }
+}
